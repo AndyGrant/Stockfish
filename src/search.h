@@ -318,8 +318,8 @@ class Worker {
     ContinuationHistory (&continuationHistory)[2][2];
 
    private:
-    bool iterative_deepening();
-    void search_aspiration_window(Stack* ss, usize multiPV, int searchAgainCounter);
+    void iterative_deepening();
+    void search_aspiration_window(Stack* ss, int searchAgainCounter);
 
     void
     do_move(Position& pos, const Move move, const bool givesCheck, const bool capture, Stack& ss);
